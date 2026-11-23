@@ -105,24 +105,24 @@
     "shopifyVariantId": "42019722920069"
   },
   {
-    "cakeName": "Petit Gâteaux - The Diwali Edit | Default Title",
-    "shopifyTitle": "Petit Gâteaux - The Diwali Edit",
+    "cakeName": "Petit G\u00e2teaux - The Diwali Edit | Default Title",
+    "shopifyTitle": "Petit G\u00e2teaux - The Diwali Edit",
     "shopifyVariantTitle": "Default Title",
     "petpoojaItemId": "1318109616",
     "petpoojaItemName": "Diwali Edit Petit Gateaux Box Of 4",
     "shopifyVariantId": "41967341699205"
   },
   {
-    "cakeName": "CRÈMEVORA's Jars of Joy- The Diwali Edit | Default Title",
-    "shopifyTitle": "CRÈMEVORA's Jars of Joy- The Diwali Edit",
+    "cakeName": "CR\u00c8MEVORA's Jars of Joy- The Diwali Edit | Default Title",
+    "shopifyTitle": "CR\u00c8MEVORA's Jars of Joy- The Diwali Edit",
     "shopifyVariantTitle": "Default Title",
     "petpoojaItemId": "1318109618",
     "petpoojaItemName": "Cremevora's Jars Of Joy",
     "shopifyVariantId": "41967341502597"
   },
   {
-    "cakeName": "CRÈMEVORA's Box of Joy - The Diwali Edit | 700 GM",
-    "shopifyTitle": "CRÈMEVORA's Box of Joy - The Diwali Edit",
+    "cakeName": "CR\u00c8MEVORA's Box of Joy - The Diwali Edit | 700 GM",
+    "shopifyTitle": "CR\u00c8MEVORA's Box of Joy - The Diwali Edit",
     "shopifyVariantTitle": "700 GM",
     "petpoojaItemId": "1318109617",
     "petpoojaItemName": "Cremevora's Box Of Joy",
@@ -516,5 +516,296 @@
     "shopifySku": "CVPC - 10",
     "petpoojaItemId": "1318109714",
     "petpoojaItemName": "Petit Gateaux Box Of Four"
+  },
+  {
+    "cakeName": "Pistachio Strawberry Royal - New Year Edit | 600 GM",
+    "shopifyTitle": "Pistachio Strawberry Royal - New Year Edit",
+    "shopifyVariantTitle": "600 GM",
+    "petpoojaItemId": "1321946419",
+    "petpoojaItemName": "Pistachio Strawberry Royal - New Year Edit",
+    "shopifySku": "CVPS-50 HNY",
+    "shopifyVariantId": "42903868735621",
+    "petpoojaVariationId": "1321946420",
+    "petpoojaVariationName": "600 Gms"
+  },
+  {
+    "cakeName": "Pistachio Strawberry Royal - New Year Edit | 1000 GM",
+    "shopifyTitle": "Pistachio Strawberry Royal - New Year Edit",
+    "shopifyVariantTitle": "1000 GM",
+    "petpoojaItemId": "1321946419",
+    "petpoojaItemName": "Pistachio Strawberry Royal - New Year Edit",
+    "shopifySku": "CVPS-100 HNY",
+    "shopifyVariantId": "42903868768389",
+    "petpoojaVariationId": "1321946421",
+    "petpoojaVariationName": "1000 Gms"
+  },
+  {
+    "cakeName": "BELGIAN BROWNIE LAVA TRUFFLE - New Year Edit | 500 GM / Regular",
+    "shopifyTitle": "BELGIAN BROWNIE LAVA TRUFFLE - New Year Edit",
+    "shopifyVariantTitle": "500 GM / Regular",
+    "petpoojaItemId": "1321946406",
+    "petpoojaItemName": "Belgian Brownie Lava Truffle - New Year Edit Regular",
+    "shopifySku": "CVMB-50 HNY",
+    "shopifyVariantId": "42903867359365",
+    "petpoojaVariationId": "1321946408",
+    "petpoojaVariationName": "500 Gms"
+  },
+  {
+    "cakeName": "BELGIAN BROWNIE LAVA TRUFFLE - New Year Edit | 500 GM / Sugar Free",
+    "shopifyTitle": "BELGIAN BROWNIE LAVA TRUFFLE - New Year Edit",
+    "shopifyVariantTitle": "500 GM / Sugar Free",
+    "petpoojaItemId": "1321946407",
+    "petpoojaItemName": "Belgian Brownie Lava Truffle - New Year Edit Sugar Free",
+    "shopifySku": "CVMB-SF50 HNY",
+    "shopifyVariantId": "42903867392133",
+    "petpoojaVariationId": "1321946410",
+    "petpoojaVariationName": "500 Gms"
+  },
+  {
+    "cakeName": "BELGIAN BROWNIE LAVA TRUFFLE - New Year Edit | 850 GM / Regular",
+    "shopifyTitle": "BELGIAN BROWNIE LAVA TRUFFLE - New Year Edit",
+    "shopifyVariantTitle": "850 GM / Regular",
+    "petpoojaItemId": "1321946406",
+    "petpoojaItemName": "Belgian Brownie Lava Truffle - New Year Edit Regular",
+    "shopifySku": "CVMB-100 HNY",
+    "shopifyVariantId": "42903867424901",
+    "petpoojaVariationId": "1321946409",
+    "petpoojaVariationName": "850 Gms"
+  },
+  {
+    "cakeName": "BELGIAN BROWNIE LAVA TRUFFLE - New Year Edit | 850 GM / Sugar Free",
+    "shopifyTitle": "BELGIAN BROWNIE LAVA TRUFFLE - New Year Edit",
+    "shopifyVariantTitle": "850 GM / Sugar Free",
+    "petpoojaItemId": "1321946407",
+    "petpoojaItemName": "Belgian Brownie Lava Truffle - New Year Edit Sugar Free",
+    "shopifySku": "CVMB-SF100 HNY",
+    "shopifyVariantId": "42903867457669",
+    "petpoojaVariationId": "1321946411",
+    "petpoojaVariationName": "850 Gms"
+  },
+  {
+    "cakeName": "Christmas Petit Gateaux - Xmas Edit | 400 GM ( 100 GM Each)",
+    "shopifyTitle": "Christmas Petit Gateaux - Xmas Edit",
+    "shopifyVariantTitle": "400 GM ( 100 GM Each)",
+    "petpoojaItemId": "1321945190",
+    "petpoojaItemName": "Christmas Petit Gateaux - Xmas Edit",
+    "shopifySku": "CVPC-10 XMAS",
+    "shopifyVariantId": "42903866671237"
+  },
+  {
+    "cakeName": "The Hazelnut Chocolate Rocher- Xmas Edit | '600",
+    "shopifyTitle": "The Hazelnut Chocolate Rocher- Xmas Edit",
+    "shopifyVariantTitle": "'600",
+    "petpoojaItemId": "1321945189",
+    "petpoojaItemName": "The Hazelnut Chocolate Rocher - Xmas Edit",
+    "shopifySku": "CVHC-50",
+    "shopifyVariantId": "42903864344709",
+    "petpoojaVariationId": "1321945203",
+    "petpoojaVariationName": "600 Gms"
+  },
+  {
+    "cakeName": "The Hazelnut Chocolate Rocher- Xmas Edit | '1050",
+    "shopifyTitle": "The Hazelnut Chocolate Rocher- Xmas Edit",
+    "shopifyVariantTitle": "'1050",
+    "petpoojaItemId": "1321945189",
+    "petpoojaItemName": "The Hazelnut Chocolate Rocher - Xmas Edit",
+    "shopifySku": "CVHC-100",
+    "shopifyVariantId": "42903864377477",
+    "petpoojaVariationId": "1321945204",
+    "petpoojaVariationName": "1050 Gms"
+  },
+  {
+    "cakeName": "Chocolate and Strawbery Bliss -Xmas Edit | 550 GM / Regular",
+    "shopifyTitle": "Chocolate and Strawbery Bliss -Xmas Edit",
+    "shopifyVariantTitle": "550 GM / Regular",
+    "petpoojaItemId": "1321945187",
+    "petpoojaItemName": "Chocolate And Strawbery Bliss - Xmas Edit Regular",
+    "shopifySku": "CVCS-50 XMAS",
+    "shopifyVariantId": "42903863296133",
+    "petpoojaVariationId": "1321945199",
+    "petpoojaVariationName": "550 Gms"
+  },
+  {
+    "cakeName": "Chocolate and Strawbery Bliss -Xmas Edit | 550 GM / Sugar Free",
+    "shopifyTitle": "Chocolate and Strawbery Bliss -Xmas Edit",
+    "shopifyVariantTitle": "550 GM / Sugar Free",
+    "petpoojaItemId": "1321945188",
+    "petpoojaItemName": "Chocolate And Strawbery Bliss - Xmas Edit Sugar Free",
+    "shopifySku": "CVMB-SF50 XMAS",
+    "shopifyVariantId": "42903863328901",
+    "petpoojaVariationId": "1321945201",
+    "petpoojaVariationName": "550 Gms"
+  },
+  {
+    "cakeName": "Chocolate and Strawbery Bliss -Xmas Edit | 950 GM / Regular",
+    "shopifyTitle": "Chocolate and Strawbery Bliss -Xmas Edit",
+    "shopifyVariantTitle": "950 GM / Regular",
+    "petpoojaItemId": "1321945187",
+    "petpoojaItemName": "Chocolate And Strawbery Bliss - Xmas Edit Regular",
+    "shopifySku": "CVCS-100XMAS",
+    "shopifyVariantId": "42903863361669",
+    "petpoojaVariationId": "1321945200",
+    "petpoojaVariationName": "1000 Gms"
+  },
+  {
+    "cakeName": "Chocolate and Strawbery Bliss -Xmas Edit | 950 GM / Sugar Free",
+    "shopifyTitle": "Chocolate and Strawbery Bliss -Xmas Edit",
+    "shopifyVariantTitle": "950 GM / Sugar Free",
+    "petpoojaItemId": "1321945188",
+    "petpoojaItemName": "Chocolate And Strawbery Bliss - Xmas Edit Sugar Free",
+    "shopifySku": "CVMB -SF100 XMAS",
+    "shopifyVariantId": "42903863394437",
+    "petpoojaVariationId": "1321945202",
+    "petpoojaVariationName": "1000 Gms"
+  },
+  {
+    "cakeName": "Pistachio Strawberry Royale - Xmas Edit | 600 GM",
+    "shopifyTitle": "Pistachio Strawberry Royale - Xmas Edit",
+    "shopifyVariantTitle": "600 GM",
+    "petpoojaItemId": "1321945186",
+    "petpoojaItemName": "Pistachio Strawberry Royale - Xmas Edit",
+    "shopifySku": "CVPS-50 XMAS",
+    "shopifyVariantId": "42903862149253",
+    "petpoojaVariationId": "1321945197",
+    "petpoojaVariationName": "600 Gms"
+  },
+  {
+    "cakeName": "Pistachio Strawberry Royale - Xmas Edit | 1000 GM",
+    "shopifyTitle": "Pistachio Strawberry Royale - Xmas Edit",
+    "shopifyVariantTitle": "1000 GM",
+    "petpoojaItemId": "1321945186",
+    "petpoojaItemName": "Pistachio Strawberry Royale - Xmas Edit",
+    "shopifySku": "CVPS-100 XMAS",
+    "shopifyVariantId": "42903862182021",
+    "petpoojaVariationId": "1321945198",
+    "petpoojaVariationName": "1000 Gms"
+  },
+  {
+    "cakeName": "Strawberry Tiramisu | 550 GM",
+    "shopifyTitle": "Strawberry Tiramisu",
+    "shopifyVariantTitle": "550 GM",
+    "petpoojaItemId": "1321945185",
+    "petpoojaItemName": "Strawberry Tiramisu",
+    "shopifySku": "CVST-50",
+    "shopifyVariantId": "42903861723269",
+    "petpoojaVariationId": "1321945195",
+    "petpoojaVariationName": "550 Gms"
+  },
+  {
+    "cakeName": "Strawberry Tiramisu | 1050 GM",
+    "shopifyTitle": "Strawberry Tiramisu",
+    "shopifyVariantTitle": "1050 GM",
+    "petpoojaItemId": "1321945185",
+    "petpoojaItemName": "Strawberry Tiramisu",
+    "shopifySku": "CVST-100",
+    "shopifyVariantId": "42903861756037",
+    "petpoojaVariationId": "1321945196",
+    "petpoojaVariationName": "1050 Gms"
+  },
+  {
+    "cakeName": "Brownie Stawberry Lava Truffle- Xmas Edit | 600 GM / Regular",
+    "shopifyTitle": "Brownie Stawberry Lava Truffle- Xmas Edit",
+    "shopifyVariantTitle": "600 GM / Regular",
+    "petpoojaItemId": "1321945183",
+    "petpoojaItemName": "Brownie Stawberry Lava Truffle - Xmas Edit Regular",
+    "shopifySku": "CVBS-50 STR",
+    "shopifyVariantId": "42903860347013",
+    "petpoojaVariationId": "1321945191",
+    "petpoojaVariationName": "600 Gms"
+  },
+  {
+    "cakeName": "Brownie Stawberry Lava Truffle- Xmas Edit | 600 GM / Sugar Free",
+    "shopifyTitle": "Brownie Stawberry Lava Truffle- Xmas Edit",
+    "shopifyVariantTitle": "600 GM / Sugar Free",
+    "petpoojaItemId": "1321945184",
+    "petpoojaItemName": "Brownie Stawberry Lava Truffle - Xmas Edit Sugar Free",
+    "shopifySku": "CVBS-SF50 STR",
+    "shopifyVariantId": "42903860379781",
+    "petpoojaVariationId": "1321945193",
+    "petpoojaVariationName": "600 Gms"
+  },
+  {
+    "cakeName": "Brownie Stawberry Lava Truffle- Xmas Edit | 900GM / Regular",
+    "shopifyTitle": "Brownie Stawberry Lava Truffle- Xmas Edit",
+    "shopifyVariantTitle": "900GM / Regular",
+    "petpoojaItemId": "1321945183",
+    "petpoojaItemName": "Brownie Stawberry Lava Truffle - Xmas Edit Regular",
+    "shopifySku": "CVBS-100STR",
+    "shopifyVariantId": "42903860412549",
+    "petpoojaVariationId": "1321945192",
+    "petpoojaVariationName": "900 Gms"
+  },
+  {
+    "cakeName": "Brownie Stawberry Lava Truffle- Xmas Edit | 900GM / Sugar Free",
+    "shopifyTitle": "Brownie Stawberry Lava Truffle- Xmas Edit",
+    "shopifyVariantTitle": "900GM / Sugar Free",
+    "petpoojaItemId": "1321945184",
+    "petpoojaItemName": "Brownie Stawberry Lava Truffle - Xmas Edit Sugar Free",
+    "shopifySku": "CVBS-SF100STR",
+    "shopifyVariantId": "42903860445317",
+    "petpoojaVariationId": "1321945194",
+    "petpoojaVariationName": "900 Gms"
+  },
+  {
+    "cakeName": "BELGIAN BROWNIE LAVA TRUFFLE - Xmas Edit | 500 GM / Regular",
+    "shopifyTitle": "BELGIAN BROWNIE LAVA TRUFFLE - Xmas Edit",
+    "shopifyVariantTitle": "500 GM / Regular",
+    "petpoojaItemId": "1321935905",
+    "petpoojaItemName": "Belgian Brownie Lava Truffle - Xmas Edit Regular",
+    "shopifySku": "CVMB-50 XMAS",
+    "shopifyVariantId": "42903858249861",
+    "petpoojaVariationId": "1321935907",
+    "petpoojaVariationName": "500 Gms"
+  },
+  {
+    "cakeName": "BELGIAN BROWNIE LAVA TRUFFLE - Xmas Edit | 500 GM / Sugar Free",
+    "shopifyTitle": "BELGIAN BROWNIE LAVA TRUFFLE - Xmas Edit",
+    "shopifyVariantTitle": "500 GM / Sugar Free",
+    "petpoojaItemId": "1321935906",
+    "petpoojaItemName": "Belgian Brownie Lava Truffle - Xmas Edit Sugar Free",
+    "shopifySku": "CVMB-SF50- XMAS",
+    "shopifyVariantId": "42903858282629",
+    "petpoojaVariationId": "1321935908",
+    "petpoojaVariationName": "500 Gms"
+  },
+  {
+    "cakeName": "BELGIAN BROWNIE LAVA TRUFFLE - Xmas Edit | 850 GM / Regular",
+    "shopifyTitle": "BELGIAN BROWNIE LAVA TRUFFLE - Xmas Edit",
+    "shopifyVariantTitle": "850 GM / Regular",
+    "petpoojaItemId": "1321935905",
+    "petpoojaItemName": "Belgian Brownie Lava Truffle - Xmas Edit Regular",
+    "shopifySku": "CVMB-100 XMAS",
+    "shopifyVariantId": "42903858315397",
+    "petpoojaVariationId": "1321938004",
+    "petpoojaVariationName": "850 Gms"
+  },
+  {
+    "cakeName": "BELGIAN BROWNIE LAVA TRUFFLE - Xmas Edit | 850 GM / Sugar Free",
+    "shopifyTitle": "BELGIAN BROWNIE LAVA TRUFFLE - Xmas Edit",
+    "shopifyVariantTitle": "850 GM / Sugar Free",
+    "petpoojaItemId": "1321935906",
+    "petpoojaItemName": "Belgian Brownie Lava Truffle - Xmas Edit Sugar Free",
+    "shopifySku": "CVMB-SF100- XMAS",
+    "shopifyVariantId": "42903858348165",
+    "petpoojaVariationId": "1321938030",
+    "petpoojaVariationName": "850 Gms"
+  },
+  {
+    "cakeName": "Millet Christmas Plum Fruit & Nut Xmas Edit (Sugar free and Gluten Free) | 700 GM",
+    "shopifyTitle": "Millet Christmas Plum Fruit & Nut Xmas Edit (Sugar free and Gluten Free)",
+    "shopifyVariantTitle": "700 GM",
+    "petpoojaItemId": "1321935904",
+    "petpoojaItemName": "Millet Christmas Plum Fruit & Nut Xmas Edit Sugar Free and Gluten Free",
+    "shopifySku": "CF-MCPF-SF70",
+    "shopifyVariantId": "42903857004677"
+  },
+  {
+    "cakeName": "Christmas Plum Fruit & Nut - Xmas Edit | 650 GM",
+    "shopifyTitle": "Christmas Plum Fruit & Nut - Xmas Edit",
+    "shopifyVariantTitle": "650 GM",
+    "petpoojaItemId": "1321931825",
+    "petpoojaItemName": "Christmas Plum Fruit & Nut - Xmas Edit",
+    "shopifySku": "CF-CPF-70",
+    "shopifyVariantId": "42893092847749"
   }
 ]
